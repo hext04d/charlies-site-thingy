@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hello</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body class="dark:bg-gray-800 p-4 sm:p-6 md:p-8 text-white ">
+
+    <!-- 
+      Main page container.
+      - `max-w-[1000px]` sets the maximum width to 1000px.
+      - `mx-auto` centers the container horizontally.
+      - `flex flex-col` arranges its direct children (logo and content) in a vertical column.
+    -->
+    <div class="max-w-[1000px] mx-auto rounded-xl shadow-md p-8">
+
+        <!-- Logo Section -->
+        <header id="logo" class="text-center mb-8 pb-6 border-b border-green-500">
+            <h1 class="text-3xl font-bold text-white">Your Logo Here</h1>
+            <p class="text-white mt-1">A brief and catchy tagline</p>
+        </header>
+
+        <!-- 
+          Container for the two side-by-side boxes.
+          - `flex` creates the flex container.
+          - `flex-col` stacks the boxes on mobile.
+          - `md:flex-row` places them side-by-side on medium screens and up.
+          - `gap-8` adds space between the boxes.
+        -->
+        <main class="flex flex-col md:flex-row gap-2">
+
+            <!-- Left Box: Description -->
+            <section id="description-box" class="w-full md:w-1/2 border border-green-500 p-6">
+                <h2 class="text-xl font-semibold text-white mb-4">About Us</h2>
+                <p class="text-white leading-relaxed">
+                    This is the description box. You can fill this area with details about your company, your mission, or the purpose of this page. It's designed to be flexible and will adjust its height based on the content inside.
+                </p>
+                <button class="mt-4 bg-black text-green-500 px-4 py-1">Link</button>
+                <button class="mt-4 bg-black text-green-500 px-4 py-1">Link</button>
+                <button class="mt-4 bg-black text-green-500 px-4 py-1">Link</button>
+            </section>
+
+            <!-- Right Box: Projects -->
+            <section id="project-box" class="w-full md:w-1/2 border border-green-500 p-6">
+                <h2 class="text-xl font-semibold text-white mb-4">Our Projects</h2>
+                <p class="text-white leading-relaxed">
+                    This is the project box. Here you can showcase your work, list key projects, or provide links to your portfolio. Like the description box, it automatically adjusts its height to match the content.
+                </p>
+            </section>
+
+            <section id="image" class="justify-top end">
+                <div class="flex justify-end">
+                    <img src="https://wallpapers.com/images/hd/pfp-pictures-zf4yl04jagawqujd.jpg" alt="Description of image" class="shadow-md">
+                </div>
+            </section>
+
+        <div id="faq" class="border-t border-green-500 pt-6 mt-6">
+            <h2 class="text-xl font-semibold text-white mb-4">Frequently Asked Questions</h2>
+            <ul class="list-disc list-inside">
+                <li class="text-gray-100"><a href="#" class="text-green-500 hover:underline">FAQ Question 1</a></li>
+                <li class="text-gray-100"><a href="#" class="text-green-500 hover:underline">FAQ Question 2</a></li>
+                <li class="text-gray-100"><a href="#" class="text-green-500 hover:underline">FAQ Question 3</a></li>
+            </ul>
+        </div>
+        </main>
+
+        <div id="blog">
+            <section id="blog" class="border-t border-green-500 pt-6 mt-6">
+                <h2 class="text-xl font-semibold text-white mb-4">Latest Blog Posts</h2>
+                <ul class="list-disc list-inside">
+                    <li class="text-gray-600"><a href="#" class="text-green-500 hover:underline">Blog Post Title 1</a></li>
+                    <li class="text-gray-600"><a href="#" class="text-green-500 hover:underline">Blog Post Title 2</a></li>
+                    <li class="text-gray-600"><a href="#" class="text-green-500 hover:underline">Blog Post Title 3</a></li>
+                </ul>
+            </section>
+        </div>
+    </div>
+
+</body>
+</html>
